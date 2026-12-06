@@ -1,0 +1,255 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Crumbs | Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#home" class="logo">Sweet<span>Crumbs.</span><small>BAKED WITH LOVE</small></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#menu">Our Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact" class="nav-order">Order Now</a>
+      <a href="admin.html">Admin Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <span class="eyebrow">FRESHLY BAKED · MADE WITH LOVE</span>
+        <h1>A little sweetness<br>goes a <span>long way.</span></h1>
+        <p>Delicious cakes, cookies and treats made fresh every day. Bring home a little happiness with every bite.</p>
+        <div class="hero-buttons">
+          <a href="#menu" class="btn">Explore Our Menu <span>→</span></a>
+          <a href="#about" class="text-link">Discover our story</a>
+        </div>
+        <div class="hero-note">
+          <span>♡</span> Fresh ingredients. Homemade happiness.
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <div class="image-decoration"></div>
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1000" alt="Beautiful chocolate celebration cake">
+        <div class="floating-note">Made with<br><strong>♡ love</strong></div>
+      </div>
+    </section>
+
+    <section class="features">
+      <div><span>✿</span><strong>Freshly Baked</strong><small>Made fresh every day</small></div>
+      <div><span>♡</span><strong>Quality Ingredients</strong><small>Only the good stuff</small></div>
+      <div><span>✧</span><strong>Made with Love</strong><small>A little joy in every bite</small></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=900" alt="Fresh bakery cupcakes">
+      </div>
+      <div class="about-content">
+        <span class="eyebrow">OUR LITTLE STORY</span>
+        <h2>Baking happiness,<br><span>one treat at a time.</span></h2>
+        <p>At Sweet Crumbs, we believe life's sweetest moments deserve something special. We make delicious treats with care, quality ingredients and lots of love.</p>
+        <a href="#menu" class="btn">Explore Treats →</a>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading">
+        <span class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</span>
+        <h2>Our Sweet <span>Menu</span></h2>
+        <p>Freshly made favourites to brighten your day.</p>
+      </div>
+
+      <div class="menu-container">
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate cake">
+          <div class="menu-info">
+            <span class="product-type">BESTSELLER</span>
+            <h3>Chocolate Cake</h3>
+            <p>Rich, soft and full of chocolate goodness.</p>
+            <div class="menu-bottom"><strong>₹550</strong><button class="order-button" data-product="Chocolate Cake">Order Now ↗</button></div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Strawberry cupcakes">
+          <div class="menu-info">
+            <span class="product-type">CUSTOMER FAVOURITE</span>
+            <h3>Strawberry Cupcakes</h3>
+            <p>Fluffy cupcakes with sweet strawberry cream.</p>
+            <div class="menu-bottom"><strong>₹180</strong><button class="order-button" data-product="Strawberry Cupcakes">Order Now ↗</button></div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1551106652-a5bcf4b29ab6?w=600" alt="Classic donuts">
+          <div class="menu-info">
+            <span class="product-type">FRESHLY MADE</span>
+            <h3>Classic Donuts</h3>
+            <p>Soft, fluffy donuts with a sweet glaze.</p>
+            <div class="menu-bottom"><strong>₹100</strong><button class="order-button" data-product="Classic Donuts">Order Now ↗</button></div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Chocolate cookies">
+          <div class="menu-info">
+            <span class="product-type">SWEET CRUNCH</span>
+            <h3>Chocolate Cookies</h3>
+            <p>Golden cookies with chocolate chips.</p>
+            <div class="menu-bottom"><strong>₹150</strong><button class="order-button" data-product="Chocolate Cookies">Order Now ↗</button></div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600" alt="Fresh bread">
+          <div class="menu-info">
+            <span class="product-type">BAKERY CLASSIC</span>
+            <h3>Fresh Bread</h3>
+            <p>Soft, warm and freshly baked bread.</p>
+            <div class="menu-bottom"><strong>₹80</strong><button class="order-button" data-product="Fresh Bread">Order Now ↗</button></div>
+          </div>
+        </article>
+
+        <article class="menu-card">
+          <img src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?w=600" alt="Birthday cake">
+          <div class="menu-info">
+            <span class="product-type">CELEBRATION PICK</span>
+            <h3>Birthday Cake</h3>
+            <p>A special cake for your special moments.</p>
+            <div class="menu-bottom"><strong>₹750</strong><button class="order-button" data-product="Birthday Cake">Order Now ↗</button></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="pink-banner">
+      <div>
+        <span>MADE FOR YOUR HAPPY MOMENTS</span>
+        <h2>Every celebration needs<br>a little sweetness.</h2>
+      </div>
+      <a href="#contact" class="banner-button">Place Your Order →</a>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading">
+        <span class="eyebrow">A FEAST FOR YOUR EYES</span>
+        <h2>Fresh from <span>our oven</span></h2>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600" alt="Sweet bakery treat">
+        <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600" alt="Cupcakes">
+        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600" alt="Chocolate cake">
+        <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600" alt="Cookies">
+      </div>
+    </section>
+
+    <section class="section reviews-section" id="reviews">
+      <div class="section-heading">
+        <span class="eyebrow">KIND WORDS</span>
+        <h2>Love from our <span>customers</span></h2>
+      </div>
+      <div class="review-container">
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"The chocolate cake was so soft and delicious. Loved every bite!"</p>
+          <strong>— Happy Customer</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Beautiful cupcakes and lovely taste. Definitely ordering again!"</p>
+          <strong>— Sweet Tooth</strong>
+        </article>
+        <article class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Fresh, tasty and beautifully made. Perfect for celebrations."</p>
+          <strong>— Bakery Lover</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-intro">
+        <span class="eyebrow">LET'S MAKE IT SWEET</span>
+        <h2>Your next sweet<br><span>moment starts here.</span></h2>
+        <p>Fill in your details and send us your order request. We'll be happy to hear from you!</p>
+        <div class="contact-promise">♡ Your order request will be saved securely in our order database.</div>
+      </div>
+
+      <form class="order-form" id="contactForm">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="customerName">Your Name *</label>
+            <input id="customerName" name="customerName" type="text" placeholder="Enter your name" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customerEmail">Email Address *</label>
+            <input id="customerEmail" name="customerEmail" type="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customerPhone">Phone Number *</label>
+            <input id="customerPhone" name="customerPhone" type="tel" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required>
+          </div>
+
+          <div class="form-group">
+            <label for="customerAddress">Delivery Address *</label>
+            <textarea id="customerAddress" name="customerAddress" rows="3" placeholder="Enter your complete delivery address" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="customerSubject">Select Product *</label>
+            <select id="customerSubject" name="customerSubject" required>
+              <option value="">Choose a sweet treat</option>
+              <option>Chocolate Cake</option>
+              <option>Strawberry Cupcakes</option>
+              <option>Classic Donuts</option>
+              <option>Chocolate Cookies</option>
+              <option>Fresh Bread</option>
+              <option>Birthday Cake</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="customerQuantity">Quantity *</label>
+          <input id="customerQuantity" name="customerQuantity" type="number" min="1" value="1" required>
+        </div>
+
+        <div class="form-group">
+          <label for="customerMessage">Your Message *</label>
+          <textarea id="customerMessage" name="customerMessage" rows="4" placeholder="Any special instructions for your order?" required></textarea>
+        </div>
+
+        <button class="submit-button" type="submit" id="submitButton">Send Order ♡</button>
+        <p class="form-status" id="formStatus" role="status"></p>
+        <p class="form-small">Your order request will be saved securely in our order database.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#home" class="logo">Sweet<span>Crumbs.</span><small>BAKED WITH LOVE</small></a>
+    <p>Freshly baked happiness, made with love. ♡</p>
+    <small>© 2026 Sweet Crumbs Bakery. All rights reserved.</small>
+  </footer>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

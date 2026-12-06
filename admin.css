@@ -1,0 +1,422 @@
+
+:root {
+  --cream:#f8f4ec;
+  --white:#fffefa;
+  --brown:#38251e;
+  --brown2:#654b3d;
+  --gold:#b58b55;
+  --muted:#998b7e;
+  --line:#eee5d9;
+  --green:#668c70;
+}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+body {
+  background:var(--cream);
+  color:var(--brown);
+  font-family:'DM Sans',sans-serif;
+}
+
+button,input,select {
+  font:inherit;
+}
+
+button {
+  cursor:pointer;
+}
+
+.admin-wrap {
+  min-height:100vh;
+}
+
+.dashboard {
+  display:grid;
+  grid-template-columns:245px minmax(0,1fr);
+  min-height:100vh;
+}
+
+.sidebar {
+  background:var(--brown);
+  color:white;
+  padding:30px 19px;
+  display:flex;
+  flex-direction:column;
+}
+
+.logo {
+  font:26px 'Playfair Display',serif;
+  color:#f1d7b5;
+  padding:5px 12px;
+}
+
+.logo small {
+  display:block;
+  font:9px 'DM Sans',sans-serif;
+  letter-spacing:4px;
+  color:#c5a98d;
+  margin-top:8px;
+}
+
+.side-label {
+  color:#aa9684;
+  font-size:10px;
+  letter-spacing:2px;
+  margin:40px 12px 14px;
+}
+
+.sidebar a {
+  display:block;
+  text-decoration:none;
+  color:#d8c8b9;
+  padding:13px 14px;
+  border-radius:9px;
+  margin-bottom:7px;
+  font-size:13px;
+  transition:.2s;
+}
+
+.sidebar a:hover,
+.sidebar a.active {
+  background:#765746;
+  color:#fff1dd;
+}
+
+.sidebar-bottom {
+  margin-top:auto;
+  padding:20px 12px 0;
+  border-top:1px solid #654b3d;
+  color:#c6b2a1;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.main {
+  min-width:0;
+  padding:32px 4%;
+}
+
+.topbar {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  margin-bottom:27px;
+  flex-wrap:wrap;
+}
+
+.eyebrow {
+  color:var(--gold);
+  letter-spacing:2.5px;
+  font-size:10px;
+  font-weight:700;
+  margin-bottom:7px;
+}
+
+.topbar h1 {
+  font:30px 'Playfair Display',serif;
+}
+
+.profile {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-size:12px;
+}
+
+.avatar {
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:#e8d3bd;
+  display:grid;
+  place-items:center;
+  color:#684d3b;
+  font-weight:700;
+}
+
+.profile small {
+  color:var(--muted);
+}
+
+.logout-btn {
+  background:#a97e56;
+  border:0;
+  border-radius:8px;
+  color:white;
+  padding:10px 16px;
+  font-size:12px;
+}
+
+.hero {
+  min-height:215px;
+  border-radius:13px;
+  padding:35px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  color:white;
+  background:
+    linear-gradient(90deg,rgba(43,28,22,.88),rgba(43,28,22,.15)),
+    url('https://images.unsplash.com/photo-1488477181946-6428a0291777?w=1500') center/cover;
+  margin-bottom:28px;
+}
+
+.hero .eyebrow {
+  color:#edcda5;
+}
+
+.hero h2 {
+  font:36px 'Playfair Display',serif;
+  max-width:490px;
+  line-height:1.25;
+}
+
+.hero p {
+  color:#f0dfd0;
+  font-size:13px;
+  margin-top:12px;
+}
+
+.section-heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:16px;
+}
+
+.section-heading h2,
+.panel-title h2 {
+  font:22px 'Playfair Display',serif;
+}
+
+.section-heading span,
+.panel-title span {
+  color:var(--muted);
+  font-size:11px;
+}
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:15px;
+  margin-bottom:29px;
+}
+
+.stat-card {
+  background:var(--white);
+  border:1px solid var(--line);
+  padding:21px 19px;
+  border-radius:12px;
+  position:relative;
+  overflow:hidden;
+}
+
+.stat-icon {
+  font-size:20px;
+  margin-bottom:13px;
+}
+
+.stat-card p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.stat-card h3 {
+  font:31px 'Playfair Display',serif;
+  margin-top:7px;
+}
+
+.panel {
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:13px;
+  padding:23px;
+  min-width:0;
+}
+
+.panel-title {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+  margin-bottom:20px;
+}
+
+.table-scroll {
+  overflow-x:auto;
+}
+
+table {
+  border-collapse:collapse;
+  width:100%;
+  min-width:690px;
+}
+
+th {
+  text-align:left;
+  padding:13px 12px;
+  background:#f6f0e7;
+  color:#806b58;
+  font-size:10px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+td {
+  padding:14px 12px;
+  border-bottom:1px solid var(--line);
+  font-size:12px;
+  color:#624e40;
+}
+
+td select {
+  border:1px solid #e8d9c8;
+  padding:8px;
+  border-radius:7px;
+  background:#fffefa;
+  color:var(--brown);
+  font-size:12px;
+}
+
+.message {
+  padding:14px;
+  background:#f8f1e9;
+  border-radius:8px;
+  color:#735d4b;
+  font-size:13px;
+  margin:12px 0;
+}
+
+.login-screen {
+  min-height:100vh;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  background:var(--cream);
+}
+
+.login-image {
+  background:
+    linear-gradient(rgba(40,24,17,.15),rgba(40,24,17,.5)),
+    url('https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=1200') center/cover;
+  display:flex;
+  align-items:flex-end;
+  padding:50px;
+  color:white;
+}
+
+.login-image h2 {
+  font:42px 'Playfair Display',serif;
+  max-width:420px;
+}
+
+.login-side {
+  display:grid;
+  place-items:center;
+  padding:30px;
+}
+
+.login-card {
+  width:100%;
+  max-width:390px;
+  background:var(--white);
+  padding:40px;
+  border:1px solid var(--line);
+  border-radius:14px;
+  box-shadow:0 15px 50px #4c32200d;
+}
+
+.login-card h1 {
+  font:31px 'Playfair Display',serif;
+  margin-bottom:8px;
+}
+
+.login-card p {
+  color:var(--muted);
+  font-size:13px;
+  margin-bottom:25px;
+}
+
+.login-card input {
+  width:100%;
+  padding:14px;
+  margin-bottom:14px;
+  border:1px solid var(--line);
+  border-radius:8px;
+  outline:none;
+}
+
+.login-card input:focus {
+  border-color:var(--gold);
+}
+
+.login-card button {
+  width:100%;
+  padding:14px;
+  background:var(--brown);
+  color:white;
+  border:0;
+  border-radius:8px;
+  margin-top:8px;
+}
+
+@media(max-width:1050px) {
+  .stats {
+    grid-template-columns:repeat(2,minmax(0,1fr));
+  }
+}
+
+@media(max-width:700px) {
+  .dashboard {
+    grid-template-columns:1fr;
+  }
+
+  .sidebar {
+    padding:20px;
+  }
+
+  .side-label {
+    margin-top:18px;
+  }
+
+  .sidebar-bottom {
+    margin-top:15px;
+  }
+
+  .main {
+    padding:22px 15px;
+  }
+
+  .hero {
+    padding:25px;
+    min-height:185px;
+  }
+
+  .hero h2 {
+    font-size:28px;
+  }
+
+  .topbar h1 {
+    font-size:24px;
+  }
+
+  .login-screen {
+    grid-template-columns:1fr;
+  }
+
+  .login-image {
+    display:none;
+  }
+
+  .login-side {
+    min-height:100vh;
+  }
+
+  .login-card {
+    padding:27px;
+  }
+}
